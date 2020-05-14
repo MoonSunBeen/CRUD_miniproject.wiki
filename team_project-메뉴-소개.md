@@ -10,7 +10,8 @@
 ## Create(문선빈)
 adddelivery() : 새로운 가게 이름을 입력받는다. 
 ## Reading(문선빈)
--1. listdatadelivery(): 현재 목록에 있는 리스트들을 보여주는 함수 -2. readdelivery(): 한개의 리스트를 보여주는 함수
+-1. listdatadelivery(): 현재 목록에 있는 리스트들을 보여주는 함수 
+-2. readdelivery(): 한개의 리스트를 보여주는 함수
 
 ## Update(황건하 5/04)
 바꾸고 싶은 것을 선택하고, 새로운 정보를 입력한다.
@@ -19,16 +20,17 @@ adddelivery() : 새로운 가게 이름을 입력받는다.
 삭제하고 싶은 것을 선택하고, 삭제한다.
 
 ## DataLoad&Save(황건하 5/6)
--1. loaddatadelivery() delivery.txt에 있는 리스트를 불러온다 -2. savedatadelivery() delivery.txt에 현재 리스트를 저장한다
+-1. loaddatadelivery() delivery.txt에 있는 리스트를 불러온다 
+-2. savedatadelivery() delivery.txt에 현재 리스트를 저장한다
 
 ## 부가적인 함수(문선빈)
--1. selectdelivery(): 사용자에게 하고싶은 것을 선택하도록 보여주는 함수 -2. selectDataNo(): 수정하거나 삭제하고 싶은 번호를 선택하게 해주는 함수
+-1. selectdelivery(): 사용자에게 하고싶은 것을 선택하도록 보여주는 함수 
+-2. selectDataNo(): 수정하거나 삭제하고 싶은 번호를 선택하게 해주는 함수
 
 ## makefile(문선빈)
 좀더 쉽게 컴파일 할 수 있게 해준다.
 
-# 메뉴 기능(역할 정하기)
-저장한 파일에서 원하는 음식점의 이름 검색 기능
-음식의 가격대를 검색하는 기능
-음식의 별점을 검색하는 기능
-가게의 전화번호를 검색하는 기능
+# 메뉴 기능
+### ## -1. searchdelivery(): 저장한 파일에서 원하는 음식점의 이름 검색 기능(황건하 5/14)
+### ## -2. searchprice(): 음식의 가격대를 검색하는 기능(문선빈 5/14)
+### ## -3. searchstarscore(): 음식의 별점을 검색하는 기능(문선빈 5/14)
